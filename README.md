@@ -22,3 +22,7 @@ Built a fault-tolerant web application architecture with an internet-facing Appl
 - Validated private subnet isolation and NAT Gateway outbound connectivity.
 - Inspected security group rules and ALB target health.
 - Tested Auto Scaling capacity adjustments.
+
+### Project Demo
+<img width="1150" height="526" alt="Untitled design (1)" src="https://github.com/user-attachments/assets/013d9285-a33a-489a-a09c-611b89762a52" />
+
