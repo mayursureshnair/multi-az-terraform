@@ -1,3 +1,24 @@
-# terraform
+# AWS Multi-AZ Highly Available Infrastructure with Terraform
 
-on progress... ⏳
+Designed and deployed a highly available AWS infrastructure across two Availability Zones using Terraform (Infrastructure as Code).
+
+### Project Overview
+Built a fault-tolerant web application architecture with an internet-facing Application Load Balancer distributing HTTP traffic across EC2 instances deployed in private subnets. An Auto Scaling Group maintains instance capacity and automatically replaces unhealthy or terminated instances.
+
+### Architecture & Implementation
+- **Networking:** Created a custom VPC with two public and two private subnets across two Availability Zones.
+- **Internet Connectivity:** Configured an Internet Gateway and two NAT Gateways, providing AZ-specific outbound internet connectivity for private instances.
+- **Load Balancing:** Deployed an Application Load Balancer across both public subnets with target groups and HTTP health checks.
+- **Compute:** Configured an EC2 Launch Template and Auto Scaling Group with a minimum capacity of 2, desired capacity of 2, and maximum capacity of 4.
+- **Security:** Implemented separate security groups for the ALB and EC2 instances, restricting backend HTTP access to traffic originating from the ALB.
+- **IAM & Access Management:** Configured an EC2 IAM role with AmazonSSMManagedInstanceCore for secure access through AWS Systems Manager Session Manager, without requiring public SSH access.
+- **Automation:** Used EC2 User Data to install Apache and dynamically display instance IDs and Availability Zones.
+- **Infrastructure as Code:** Provisioned and managed the infrastructure using modular Terraform configuration files.
+
+### Testing & Validation
+- Verified ALB traffic distribution across instances in different Availability Zones.
+- Tested automatic EC2 replacement after manual instance termination.
+- Verified application accessibility during instance replacement.
+- Validated private subnet isolation and NAT Gateway outbound connectivity.
+- Inspected security group rules and ALB target health.
+- Tested Auto Scaling capacity adjustments.
