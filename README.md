@@ -5,8 +5,6 @@ Designed and deployed a highly available AWS infrastructure across two Availabil
 ### Project Overview
 Built a fault-tolerant web application architecture with an internet-facing Application Load Balancer distributing HTTP traffic across EC2 instances deployed in private subnets. An Auto Scaling Group maintains instance capacity and automatically replaces unhealthy or terminated instances.
 
-<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/49bfcb66-7991-4e5b-8ca4-f4c9ea2eb00a" />
-
 ### Architecture & Implementation
 - **Networking:** Created a custom VPC with two public and two private subnets across two Availability Zones.
 - **Internet Connectivity:** Configured an Internet Gateway and two NAT Gateways, providing AZ-specific outbound internet connectivity for private instances.
