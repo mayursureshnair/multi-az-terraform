@@ -5,7 +5,8 @@ Designed and deployed a highly available AWS infrastructure across two Availabil
 ### Project Overview
 Built a fault-tolerant web application architecture with an internet-facing Application Load Balancer distributing HTTP traffic across EC2 instances deployed in private subnets. An Auto Scaling Group maintains instance capacity and automatically replaces unhealthy or terminated instances.
 
-<img width="1536" height="1024" alt="Terraform-Based Multi-AZ AWS Architecture" src="https://github.com/user-attachments/assets/e2e7fc35-2ddb-4496-94a8-62944c591799" />
+<img width="1536" height="1024" alt="Terraform AWS Multi-AZ Architecture Diagram" src="https://github.com/user-attachments/assets/3d8f6dce-fbdb-49e9-8a0a-806415da9049" />
+
 
 
 ### Architecture & Implementation
