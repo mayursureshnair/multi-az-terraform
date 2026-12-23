@@ -5,9 +5,7 @@ Designed and deployed a highly available AWS infrastructure across two Availabil
 ### Project Overview
 Built a fault-tolerant web application architecture with an internet-facing Application Load Balancer distributing HTTP traffic across EC2 instances deployed in private subnets. An Auto Scaling Group maintains instance capacity and automatically replaces unhealthy or terminated instances.
 
-<img width="1536" height="1024" alt="Terraform AWS Multi-AZ Architecture Diagram" src="https://github.com/user-attachments/assets/3d8f6dce-fbdb-49e9-8a0a-806415da9049" />
-
-
+<img width="1251" height="748" alt="aws-multi-az-infrastructure-diagram" src="https://github.com/user-attachments/assets/ef922899-9d6a-4e2c-bdf5-0d11ef4f5e89" />
 
 ### Architecture & Implementation
 - **Networking:** Created a custom VPC with two public and two private subnets across two Availability Zones.
