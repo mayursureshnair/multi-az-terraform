@@ -7,6 +7,8 @@ Built a fault-tolerant web application architecture with an internet-facing Appl
 
 <img width="1251" height="748" alt="aws-multi-az-infrastructure-diagram" src="https://github.com/user-attachments/assets/ef922899-9d6a-4e2c-bdf5-0d11ef4f5e89" />
 
+[Project Demo](#project-demo)
+
 ### Architecture & Implementation
 - **Networking:** Created a custom VPC with two public and two private subnets across two Availability Zones.
 - **Internet Connectivity:** Configured an Internet Gateway and two NAT Gateways, providing AZ-specific outbound internet connectivity for private instances.
